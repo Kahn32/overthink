@@ -1,0 +1,2 @@
+mistral_api_usd_cap: 0.0   # raise only after Kahn agrees to a number
+spent_usd: 0.0             # updated by the API backend from logged usage

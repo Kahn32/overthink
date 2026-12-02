@@ -1,0 +1,22 @@
+name = "c_comb"
+baseline = "r1_4bit"
+model = "mlx-community/Ministral-3-3B-Reasoning-2512-4bit"
+quant = "4bit"
+temperature = 0.7
+top_p = 1.0
+cue = "boxed"
+batch_size = 4
+
+[controller]
+type = "combined"
+
+[[controller.triggers]]
+type = "budget"
+budget = 1024
+
+[[controller.triggers]]
+type = "loop"
+tau = 0.3
+window = 1024
+every = 64
+n = 32

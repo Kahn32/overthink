@@ -1,0 +1,16 @@
+name = "c_ent"
+baseline = "r1_4bit"
+model = "mlx-community/Ministral-3-3B-Reasoning-2512-4bit"
+quant = "4bit"
+temperature = 0.7
+top_p = 1.0
+cue = "boxed"
+batch_size = 4
+
+[controller]
+type = "entropy"
+h = 0.15
+window = 256
+tau = 0.3
+every = 64
+n = 32

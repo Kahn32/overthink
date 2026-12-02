@@ -1,0 +1,18 @@
+{
+ "source": "EleutherAI/hendrycks_math",
+ "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+ "levels": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "raw_with_boxed_answer": 7496,
+ "after_level_and_single_answer_filter": 5125,
+ "removed_by_decontamination": 88,
+ "removed_exact": 1,
+ "removed_13gram": 87,
+ "dev": 100,
+ "train": 4937,
+ "seed": 0
+}
